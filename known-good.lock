@@ -1,4 +1,4 @@
-# canary 2026-11-28
+# canary 2026-11-29
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -480,7 +480,7 @@ lm_sensors 1:3.6.2-1
 lmdb 0.9.35-1
 lsof 4.99.7-1
 lua 5.5.1-1
-luajit 2.1.1795687819+3bfb8fa-1
+luajit 2.1.1795877850+b82d612-1
 lv2 1.18.10-2
 lxappearance 0.6.4-3
 lz4 1:1.11.1-1
@@ -517,7 +517,7 @@ nvidia-open-dkms 620.73.04-1
 nvidia-utils 620.73.04-1
 nwg-look 1.2.1-1
 ocl-icd 2.3.5-1
-oh-my-zsh-git r8077.44a5decbc-1
+oh-my-zsh-git r8078.e0fb74a8e-1
 onetbb 2023.2.0-1
 oniguruma 6.9.10-3
 openal 1.25.2-2
@@ -622,7 +622,7 @@ seatd 0.9.3-1
 sed 4.10-2
 serd 0.32.10-1
 shaderc 2026.4-1
-shadow 4.20.0.arch1-1
+shadow 4.20.4.arch1-1
 shared-mime-info 2.5.1-2
 slang 2.3.3-4
 slurp 1.5.0-2
