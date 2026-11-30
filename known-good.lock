@@ -1,4 +1,4 @@
-# canary 2026-11-29
+# canary 2026-11-30
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -88,7 +88,7 @@ file 5.48-1
 file-roller 44.8-1
 filesystem 2025.10.12-1
 findutils 4.11.0-1
-firefox 161.0-1
+firefox 161.0-2
 flac 1.5.0-1
 flatpak 1:1.18.6-1
 flex 2.7.9-1
@@ -517,7 +517,7 @@ nvidia-open-dkms 620.73.04-1
 nvidia-utils 620.73.04-1
 nwg-look 1.2.1-1
 ocl-icd 2.3.5-1
-oh-my-zsh-git r8078.e0fb74a8e-1
+oh-my-zsh-git r8081.f8277e504-1
 onetbb 2023.2.0-1
 oniguruma 6.9.10-3
 openal 1.25.2-2
@@ -617,7 +617,7 @@ sbc 2.2-1
 sdbus-cpp 2.4.0-1
 sddm 0.21.0-7
 sdl2-compat 2.32.74-1
-sdl3 3.4.20-1
+sdl3 3.4.20-2
 seatd 0.9.3-1
 sed 4.10-2
 serd 0.32.10-1
