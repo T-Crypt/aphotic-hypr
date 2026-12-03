@@ -1,4 +1,4 @@
-# canary 2026-12-02
+# canary 2026-12-03
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -78,7 +78,7 @@ eglexternalplatform 1.2.1-1
 elementary-icon-theme 9.0.0-1
 elfutils 0.197-1
 exo 4.20.0-2
-expat 2.10.0-1
+expat 2.11.0-1
 eza 0.23.5-2
 fakeroot 2:1.37.2-1
 ffmpeg 2:9.1-2
@@ -150,7 +150,7 @@ gtk-update-icon-cache 1:4.24.2-1
 gtk3 1:3.24.52-2
 gtk4 1:4.24.2-1
 gtkmm-4.0 4.24.0-1
-guile 3.0.11-1
+guile 3.0.12-1
 gupnp 1:1.6.10-1
 gupnp-igd 1.6.0-2
 gvfs 1.62.0-3
@@ -207,7 +207,7 @@ lib32-brotli 1.2.1-1
 lib32-bzip2 1.0.8-4
 lib32-curl 8.23.0-2
 lib32-e2fsprogs 1.47.4-1
-lib32-expat 2.10.0-1
+lib32-expat 2.11.0-1
 lib32-gcc-libs 16.2.1+r23+gd564253eb6c8-1
 lib32-glibc 2.44+r78+gfcfb867c58ab-1
 lib32-gmp 6.3.0-2
@@ -219,7 +219,7 @@ lib32-krb5 1.22.2-2
 lib32-libdisplay-info 0.3.0-1
 lib32-libdrm 2.4.134-1
 lib32-libelf 0.197-1
-lib32-libffi 3.8.1-1
+lib32-libffi 3.8.2-1
 lib32-libgcrypt 1.12.4-1
 lib32-libglvnd 1.7.0-1
 lib32-libgpg-error 1.61-1
@@ -232,7 +232,7 @@ lib32-libpciaccess 0.19-1
 lib32-libpsl 0.21.5-1
 lib32-libssh2 1.11.1-6
 lib32-libtasn1 4.21.0-1
-lib32-libunistring 1.4.2-1
+lib32-libunistring 1.5-1
 lib32-libx11 1.8.14-1
 lib32-libxau 1.0.12-1
 lib32-libxcb 1.17.0-1
@@ -317,7 +317,7 @@ libevdev 1.14.0-1
 libevent 2.1.13-3
 libexif 0.6.26-1
 libfdk-aac 3.0.0-1
-libffi 3.8.1-1
+libffi 3.8.2-1
 libfontenc 1.1.10-1
 libfreeaptx 0.2.2-1
 libfyaml 0.9.6-3
@@ -422,7 +422,7 @@ libtool 2.6.2-5
 libtsan 16.2.1+r23+gd564253eb6c8-1
 libubsan 16.2.1+r23+gd564253eb6c8-1
 libunibreak 7.0-1
-libunistring 1.4.2-1
+libunistring 1.5-1
 libunwind 1.8.3-1
 liburing 2.15-1
 libusb 1.0.30-1
@@ -517,7 +517,7 @@ nvidia-open-dkms 620.73.04-1
 nvidia-utils 620.73.04-1
 nwg-look 1.2.1-1
 ocl-icd 2.3.5-1
-oh-my-zsh-git r8081.f8277e504-1
+oh-my-zsh-git r8090.8ba0ed4ed-1
 onetbb 2023.2.0-1
 oniguruma 6.9.10-3
 openal 1.25.2-2
@@ -528,7 +528,7 @@ openjph 0.33.0-1
 openssh 10.6p2-1
 openssl 4.1.1-1
 openssl-3 3.5.10-1
-openvpn 2.7.9-1
+openvpn 2.7.10-1
 opus 1.6.1-1
 orc 0.4.44-1
 ostree 2026.6-2
@@ -668,7 +668,7 @@ util-linux-libs 2.42.4-1
 v4l-utils 1.32.0-2
 vapoursynth 81-1
 vid.stab 1.1.2-1
-visual-studio-code-bin 1.148.0-1
+visual-studio-code-bin 1.149.0-1
 vmaf 3.2.1-1
 volume_key 0.3.12-12
 vulkan-icd-loader 1.4.363.0-1
