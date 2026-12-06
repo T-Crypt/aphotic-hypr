@@ -1,4 +1,4 @@
-# canary 2026-12-05
+# canary 2026-12-06
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -260,7 +260,7 @@ lib32-xz 5.8.5-1
 lib32-zlib 1.4-1
 lib32-zstd 1.6.0-1
 libadwaita 1:1.10.0-1
-libaec 1.1.7-1
+libaec 1.1.8-1
 libappindicator 12.10.1-2
 libarchive 3.8.11-2
 libasan 16.2.1+r23+gd564253eb6c8-1
@@ -539,7 +539,7 @@ pacman-mirrorlist 20260610-1
 pam 1.7.3-1
 pambase 20260616-1
 pamixer 1.6-4
-pango 1:1.58.3-1
+pango 1:1.59.0-1
 pangomm-2.48 2.58.0-1
 papirus-folders 1.14.0-1
 papirus-icon-theme 20260801-1
@@ -549,7 +549,7 @@ pavucontrol 1:6.2-2
 pciutils 3.15.0-1
 pcre 8.45-5
 pcre2 10.49-1
-pcsclite 2.5.4-1
+pcsclite 2.5.5-1
 peg 0.1.19-1
 perl 5.44.0-1
 perl-error 0.17031-1
@@ -726,6 +726,6 @@ zlib-ng 2.3.3-1
 zsh 5.9.2-1
 zsh-autosuggestions 0.7.1-1
 zsh-syntax-highlighting 0.8.0-2
-zsh-theme-powerlevel10k-git r4340.50a35cc8-1
-zsh-theme-powerlevel10k-git-debug r4340.50a35cc8-1
+zsh-theme-powerlevel10k-git r4341.610ca4e3-1
+zsh-theme-powerlevel10k-git-debug r4341.610ca4e3-1
 zstd 1.6.0-1
