@@ -1,4 +1,4 @@
-# canary 2026-12-09
+# canary 2026-12-10
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -53,7 +53,7 @@ coreutils 9.12-3
 cpio 2.15-3
 cpptrace 1.0.4-2
 cryptsetup 2.8.9-1
-curl 8.23.0-2
+curl 8.24.0-1
 dav1d 1.5.5-1
 db5.3 5.3.28-7
 dbus 1.16.6-1
@@ -88,7 +88,7 @@ file 5.48-1
 file-roller 44.8-1
 filesystem 2025.10.12-1
 findutils 4.11.0-1
-firefox 161.0.1-1
+firefox 162.0-1
 flac 1.5.0-1
 flatpak 1:1.18.6-1
 flex 2.7.15-1
@@ -111,7 +111,7 @@ gdk-pixbuf2 2.44.8-1
 gettext 1.0-2
 giflib 6.1.3-2
 git 2.56.1-1
-github-cli 2.106.1-1
+github-cli 2.107.0-1
 glib-networking 1:2.90.1-1
 glib2 2.90.2-1
 glibc 2.44+r95+ga19add984c22-1
@@ -205,7 +205,7 @@ lcms2 2.20-1
 leancrypto 1.9.1-1
 lib32-brotli 1.2.1-1
 lib32-bzip2 1.0.8-4
-lib32-curl 8.23.0-2
+lib32-curl 8.24.0-1
 lib32-e2fsprogs 1.47.4-1
 lib32-expat 2.11.0-1
 lib32-gcc-libs 16.2.1+r23+gd564253eb6c8-1
@@ -435,7 +435,7 @@ libvpl 2.17.0-1
 libvpx 1.17.0-1
 libwacom 2.20.1-1
 libwebp 1.6.0-2
-libwireplumber 0.5.19-1
+libwireplumber 0.5.21-1
 libx11 1.8.14-1
 libxau 1.0.12-1
 libxcb 1.17.0-1
@@ -453,8 +453,8 @@ libxfont2 2.0.10-1
 libxft 2.3.9-1
 libxi 1.8.4-1
 libxinerama 1.1.6-1
-libxkbcommon 1.13.2-1
-libxkbcommon-x11 1.13.2-1
+libxkbcommon 1.13.3-1
+libxkbcommon-x11 1.13.3-1
 libxkbfile 1.2.0-1
 libxklavier 5.4-7
 libxml2 2.15.4-1
@@ -517,7 +517,7 @@ nvidia-open-dkms 620.85.02-1
 nvidia-utils 620.85.02-1
 nwg-look 1.2.1-1
 ocl-icd 2.3.5-1
-oh-my-zsh-git r8118.ee24ce51c-1
+oh-my-zsh-git r8119.8e3f188f0-1
 onetbb 2023.2.0-1
 oniguruma 6.9.10-3
 openal 1.25.2-2
@@ -569,7 +569,7 @@ poppler 26.11.0-1
 poppler-glib 26.11.0-1
 popt 1.19-2
 portaudio 1:19.7.0-4
-procps-ng 4.0.7-1
+procps-ng 4.0.8-1
 psmisc 23.7-2
 pugixml 1.16-1
 python 3.14.10-1
@@ -680,7 +680,7 @@ webp-pixbuf-loader 0.2.7-2
 webrtc-audio-processing-1 1.3-6
 wf-recorder 0.6.0-2
 which 2.25-1
-wireplumber 0.5.19-1
+wireplumber 0.5.21-1
 wl-clipboard 1:2.3.0-1
 wpa_supplicant 2:2.12-2
 x264 3:0.165.r3222.b35605a-2
