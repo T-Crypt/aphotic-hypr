@@ -1,4 +1,4 @@
-# canary 2026-12-10
+# canary 2026-12-11
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -578,7 +578,7 @@ python-certifi 2026.11.20-1
 python-cffi 2.1.1-1
 python-charset-normalizer 3.5.1-1
 python-gobject 3.58.1-1
-python-idna 3.21-1
+python-idna 3.22-1
 python-packaging 26.4-1
 python-pillow 13.0.0-1
 python-pyamdgpuinfo 2.1.8-1
