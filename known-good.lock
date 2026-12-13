@@ -1,4 +1,4 @@
-# canary 2026-12-12
+# canary 2026-12-13
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -82,7 +82,7 @@ expat 2.11.0-1
 eza 0.23.5-2
 fakeroot 2:1.37.2-1
 ffmpeg 2:9.1-2
-ffmpegthumbnailer 2.4.1-1
+ffmpegthumbnailer 2.4.2-1
 fftw 3.3.11-1
 file 5.48-1
 file-roller 44.8-1
@@ -198,7 +198,7 @@ kmod 34.4-1
 krb5 1.22.2-2
 kvantum 1.1.9-1
 kvantum-qt5 1.1.9-1
-kwindowsystem 6.32.0-1
+kwindowsystem 6.33.0-1
 l-smash 2.14.5-4
 lame 4.0-1
 lcms2 2.20-1
@@ -517,7 +517,7 @@ nvidia-open-dkms 620.85.02-1
 nvidia-utils 620.85.02-1
 nwg-look 1.2.1-1
 ocl-icd 2.3.5-1
-oh-my-zsh-git r8119.8e3f188f0-1
+oh-my-zsh-git r8123.c87fd60c1-1
 onetbb 2023.2.0-1
 oniguruma 6.9.10-3
 openal 1.25.2-2
@@ -565,8 +565,8 @@ pkgconf 3.0.11-1
 playerctl 2.4.1-5
 polkit 128-1
 polkit-gnome 0.105-12
-poppler 26.11.0-1
-poppler-glib 26.11.0-1
+poppler 26.12.0-1
+poppler-glib 26.12.0-1
 popt 1.19-2
 portaudio 1:19.7.0-4
 procps-ng 4.0.8-1
@@ -577,7 +577,7 @@ python-cairo 1.29.2-1
 python-certifi 2026.11.20-1
 python-cffi 2.1.1-1
 python-charset-normalizer 3.5.1-1
-python-gobject 3.58.1-1
+python-gobject 3.58.2-1
 python-idna 3.22-1
 python-packaging 26.4-1
 python-pillow 13.0.0-1
@@ -616,7 +616,7 @@ rubberband 4.0.0-2
 sbc 2.2-1
 sdbus-cpp 2.4.0-1
 sddm 0.21.0-7
-sdl2-compat 2.32.74-1
+sdl2-compat 2.32.76-1
 sdl3 3.4.22-1
 seatd 0.9.3-1
 sed 4.10-2
