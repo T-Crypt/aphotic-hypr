@@ -1,4 +1,4 @@
-# canary 2026-12-15
+# canary 2026-12-16
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -81,14 +81,14 @@ exo 4.20.0-2
 expat 2.11.0-1
 eza 0.23.5-2
 fakeroot 2:1.37.2-1
-ffmpeg 2:9.1-2
+ffmpeg 2:9.1-3
 ffmpegthumbnailer 2.4.2-1
 fftw 3.3.11-1
 file 5.48-1
 file-roller 44.8-1
 filesystem 2025.10.12-1
 findutils 4.11.0-1
-firefox 162.0-1
+firefox 162.0.1-1
 flac 1.5.0-1
 flatpak 1:1.18.6-1
 flex 2.7.15-1
@@ -142,9 +142,9 @@ gsettings-desktop-schemas 51.0-1
 gsettings-system-schemas 51.0-1
 gsm 1.0.24-1
 gssdp 1.6.6-1
-gst-plugins-bad-libs 1.28.9-3
-gst-plugins-base-libs 1.28.9-3
-gstreamer 1.28.9-3
+gst-plugins-bad-libs 1.28.10-2
+gst-plugins-base-libs 1.28.10-2
+gstreamer 1.28.10-2
 gtest 1.18.0-1
 gtk-update-icon-cache 1:4.24.2-1
 gtk3 1:3.24.52-2
@@ -195,7 +195,7 @@ kitty 0.51.1-1
 kitty-shell-integration 0.51.1-1
 kitty-terminfo 0.51.1-1
 kmod 34.4-1
-krb5 1.22.2-2
+krb5 1.22.4-1
 kvantum 1.1.9-1
 kvantum-qt5 1.1.9-1
 kwindowsystem 6.33.0-1
@@ -244,7 +244,7 @@ lib32-libxshmfence 1.3.3-1
 lib32-libxxf86vm 1.1.7-1
 lib32-llvm-libs 1:23.1.7-1
 lib32-lm_sensors 1:3.6.2-2
-lib32-mesa 1:26.3.1-3
+lib32-mesa 1:26.3.2-1
 lib32-ncurses 6.6-2
 lib32-nettle 4.0-2
 lib32-openssl 1:4.1.1-1
@@ -252,8 +252,8 @@ lib32-p11-kit 0.26.6-1
 lib32-spirv-tools 1:1.4.363.0-1
 lib32-systemd 262.2-1
 lib32-vulkan-icd-loader 1.4.363.0-1
-lib32-vulkan-mesa-implicit-layers 1:26.3.1-3
-lib32-vulkan-radeon 1:26.3.1-3
+lib32-vulkan-mesa-implicit-layers 1:26.3.2-1
+lib32-vulkan-radeon 1:26.3.2-1
 lib32-wayland 1.26.0-1
 lib32-xcb-util-keysyms 0.4.1-2
 lib32-xz 5.8.5-1
@@ -325,7 +325,7 @@ libgcc 16.2.1+r23+gd564253eb6c8-1
 libgcrypt 1.12.5-1
 libgfortran 16.2.1+r23+gd564253eb6c8-1
 libgirepository 1.86.0-2
-libgit2 1:1.9.7-2
+libgit2 1:1.9.8-1
 libglvnd 1.7.1-1
 libgomp 16.2.1+r23+gd564253eb6c8-1
 libgpg-error 1.62-1
@@ -338,7 +338,7 @@ libidn2 2.3.8-1
 libiec61883 1.2.0-9
 libimagequant 4.4.1-2
 libinih 62-2
-libinput 1.32.0-2
+libinput 1.33.0-1
 libisl 0.28-1
 libjpeg-turbo 3.2.1-1
 libjxl 0.13.0-1
@@ -405,7 +405,7 @@ libsixel 1.10.5-1
 libsm 1.2.6-1
 libsndfile 1.2.2-4
 libsodium 1.0.22-1
-libsoup3 3.8.1-1
+libsoup3 3.8.2-1
 libsoxr 0.1.3-5
 libssh 0.12.2-2
 libssh2 1.11.1-8
@@ -492,7 +492,7 @@ matugen 4.2.0-1
 mbedtls3 3.6.8-1
 md4c 0.6.0-2
 mdadm 4.6-2
-mesa 1:26.3.1-3
+mesa 1:26.3.2-1
 ministream 0.99.1-1
 mobile-broadband-provider-info 20261111-1
 mpdecimal 4.0.1-3
@@ -517,7 +517,7 @@ nvidia-open-dkms 620.85.02-1
 nvidia-utils 620.85.02-1
 nwg-look 1.2.1-1
 ocl-icd 2.3.5-1
-oh-my-zsh-git r8128.119916dfc-1
+oh-my-zsh-git r8130.4f609c7c4-1
 onetbb 2023.2.0-1
 oniguruma 6.9.10-3
 openal 1.25.2-2
@@ -548,11 +548,11 @@ patch 2.8.1-1
 pavucontrol 1:6.2-2
 pciutils 3.15.0-1
 pcre 8.45-5
-pcre2 10.49-1
+pcre2 10.50-1
 pcsclite 2.5.5-1
 peg 0.1.19-1
 perl 5.44.0-1
-perl-error 0.17031-1
+perl-error 0.17032-1
 perl-mailtools 2.22-3
 perl-timedate 2.38-1
 pinentry 1.3.3-1
@@ -622,7 +622,7 @@ seatd 0.9.3-1
 sed 4.10-2
 serd 0.32.10-1
 shaderc 2026.4-1
-shadow 4.20.4.arch1-1
+shadow 4.20.5.arch1-1
 shared-mime-info 2.5.1-2
 slang 2.3.3-4
 slurp 1.5.0-2
@@ -662,7 +662,7 @@ ttf-material-symbols-variable 2.874-1
 tumbler 4.20.2-3
 tzdata 2026f-1
 uchardet 0.0.8-4
-udisks2 2.12.0-1
+udisks2 2.12.1-1
 util-linux 2.42.4-1
 util-linux-libs 2.42.4-1
 v4l-utils 1.32.0-2
@@ -672,19 +672,19 @@ visual-studio-code-bin 1.150.0-1
 vmaf 3.2.1-1
 volume_key 0.3.12-12
 vulkan-icd-loader 1.4.363.0-1
-vulkan-mesa-implicit-layers 1:26.3.1-3
-vulkan-radeon 1:26.3.1-3
+vulkan-mesa-implicit-layers 1:26.3.2-1
+vulkan-radeon 1:26.3.2-1
 wayland 1.26.0-1
 wayland-protocols 1.50-1
 webp-pixbuf-loader 0.2.7-2
 webrtc-audio-processing-1 1.3-6
-wf-recorder 0.6.0-2
+wf-recorder 0.6.0-3
 which 2.25-1
 wireplumber 0.5.21-1
 wl-clipboard 1:2.3.0-1
 wpa_supplicant 2:2.12-2
 x264 3:0.165.r3222.b35605a-2
-x265 4.3-1
+x265 4.4-1
 xcb-proto 1.17.0-4
 xcb-util 0.4.1-2
 xcb-util-cursor 0.1.6-1
