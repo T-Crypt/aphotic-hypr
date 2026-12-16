@@ -91,9 +91,8 @@ findutils 4.11.0-1
 firefox 162.0.1-1
 flac 1.5.0-1
 flatpak 1:1.18.6-1
-flex 2.7.15-1
+flex 2.7.20-1
 fontconfig 2:2.18.4-1
-freeglut 3.8.0-1
 freetype2 2.15.0-1
 fribidi 1.0.18-1
 fuse-common 3.18.3-1
@@ -117,7 +116,6 @@ glib2 2.90.2-1
 glibc 2.44+r95+ga19add984c22-1
 glibmm-2.68 2.90.0-1
 glslang 1:1.4.363.0-1
-glu 9.0.3-3
 glycin 2.2.6-2
 gmp 6.3.0-3
 gnome-themes-extra 1:3.28-1
@@ -183,7 +181,6 @@ iputils 20250605-1
 iso-codes 4.20.1-1
 jack2 1.9.22-2
 jansson 2.15.1-1
-jasper 4.2.9-1
 jbigkit 2.2-1
 jemalloc 1:5.4.0-1
 jq 1.8.2-1
@@ -353,7 +350,6 @@ libmatio 1.5.30-1
 libmd 1.3.0-1
 libmicrohttpd 1.0.11-1
 libmm-glib 1.24.2-2
-libmng 2.0.3-4
 libmnl 1.0.5-2
 libmodplug 0.8.9.2-1
 libmpc 1.4.1-1
@@ -394,7 +390,7 @@ libraqm 0.11.0-1
 libraw 0.22.3-1
 libraw1394 2.1.2-4
 librist 0.2.21-1
-librsvg 2:2.63.4-1
+librsvg 2:2.63.5-1
 librsync 1:2.3.4-2
 libsamplerate 0.2.2-3
 libsasl 2.1.28-6
@@ -517,7 +513,7 @@ nvidia-open-dkms 620.85.02-1
 nvidia-utils 620.85.02-1
 nwg-look 1.2.1-1
 ocl-icd 2.3.5-1
-oh-my-zsh-git r8130.4f609c7c4-1
+oh-my-zsh-git r8137.267fbbc3d-1
 onetbb 2023.2.0-1
 oniguruma 6.9.10-3
 openal 1.25.2-2
@@ -599,7 +595,7 @@ qt5-x11extras 5.15.19-1
 qt5ct 1.9-2
 qt6-base 6.12.1-2
 qt6-declarative 6.12.1-1
-qt6-imageformats 6.12.1-1
+qt6-imageformats 6.12.1-2
 qt6-multimedia 6.12.1-1
 qt6-multimedia-ffmpeg 6.12.1-1
 qt6-shadertools 6.12.1-1
