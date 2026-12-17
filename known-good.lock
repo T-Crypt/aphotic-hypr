@@ -1,4 +1,4 @@
-# canary 2026-12-16
+# canary 2026-12-17
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -44,7 +44,7 @@ ca-certificates-utils 20240618-1
 cairo 1.18.6-1
 cairomm-1.16 1.18.1-1
 cava 1.0.0-2
-cfitsio 1:4.7.0-1
+cfitsio 1:4.8.0-1
 cjson 1.7.19-1
 cliphist 1:0.7.0-2
 colord 1.4.8-2
@@ -81,14 +81,14 @@ exo 4.20.0-2
 expat 2.11.0-1
 eza 0.23.5-2
 fakeroot 2:1.37.2-1
-ffmpeg 2:9.1-3
+ffmpeg 2:9.1-4
 ffmpegthumbnailer 2.4.2-1
 fftw 3.3.11-1
 file 5.48-1
 file-roller 44.8-1
 filesystem 2025.10.12-1
 findutils 4.11.0-1
-firefox 162.0.1-1
+firefox 162.0.1-2
 flac 1.5.0-1
 flatpak 1:1.18.6-1
 flex 2.7.20-1
@@ -103,19 +103,19 @@ gc 8.2.12-1
 gcc 16.2.1+r23+gd564253eb6c8-1
 gcc-libs 16.2.1+r23+gd564253eb6c8-1
 gcr-4 4.4.1-1
-gdb 18.1-2
-gdb-common 18.1-2
+gdb 18.1-3
+gdb-common 18.1-3
 gdbm 1.26-2
 gdk-pixbuf2 2.44.8-1
 gettext 1.0-2
 giflib 6.1.3-2
 git 2.56.1-1
-github-cli 2.107.0-1
+github-cli 2.108.0-1
 glib-networking 1:2.90.1-1
 glib2 2.90.2-1
 glibc 2.44+r95+ga19add984c22-1
 glibmm-2.68 2.90.0-1
-glslang 1:1.4.363.0-1
+glslang 1:1.4.370.0-1
 glycin 2.2.6-2
 gmp 6.3.0-3
 gnome-themes-extra 1:3.28-1
@@ -163,7 +163,7 @@ hwloc 2.16.0-1
 hyprcursor 0.1.14-1
 hyprgraphics 0.8.0-1
 hypridle 0.1.8-2
-hyprland 0.57.2-4
+hyprland 0.57.2-5
 hyprland-guiutils 0.2.2-8
 hyprlang 0.6.8-5
 hyprtoolkit 0.8.0-1
@@ -246,9 +246,9 @@ lib32-ncurses 6.6-2
 lib32-nettle 4.0-2
 lib32-openssl 1:4.1.1-1
 lib32-p11-kit 0.26.6-1
-lib32-spirv-tools 1:1.4.363.0-1
+lib32-spirv-tools 1:1.4.370.0-1
 lib32-systemd 262.2-1
-lib32-vulkan-icd-loader 1.4.363.0-1
+lib32-vulkan-icd-loader 1.4.370.0-1
 lib32-vulkan-mesa-implicit-layers 1:26.3.2-1
 lib32-vulkan-radeon 1:26.3.2-1
 lib32-wayland 1.26.0-1
@@ -335,7 +335,7 @@ libidn2 2.3.8-1
 libiec61883 1.2.0-9
 libimagequant 4.4.1-2
 libinih 62-2
-libinput 1.33.0-1
+libinput 1.33.1-1
 libisl 0.28-1
 libjpeg-turbo 3.2.1-1
 libjxl 0.13.0-1
@@ -376,10 +376,10 @@ libogg 1.3.6-1
 libopenmpt 0.8.10-1
 libp11-kit 0.26.6-1
 libpcap 1.11.1-1
-libpciaccess 0.19-1
+libpciaccess 0.19.1-1
 libpgm 5.3.128-4
 libpipewire 1:1.6.12-1
-libplacebo 7.387.0-1
+libplacebo 7.387.0-2
 libpng 1.6.59-1
 libprocps 3.3.17-5
 libproxy 0.5.12-1
@@ -442,7 +442,7 @@ libxcvt 0.1.3-1
 libxdamage 1.1.7-1
 libxdmcp 1.1.5-2
 libxext 1.3.7-1
-libxfce4ui 4.20.2-1
+libxfce4ui 4.20.3-1
 libxfce4util 4.20.1-1
 libxfixes 6.0.2-1
 libxfont2 2.0.10-1
@@ -471,7 +471,7 @@ licenses 20240728-1
 lilv 0.28.0-1
 linux-api-headers 7.3-1
 llhttp 9.3.1-1
-llvm-libs 23.1.7-1
+llvm-libs 23.1.7-2
 lm_sensors 1:3.6.2-1
 lmdb 0.9.35-1
 lsof 4.99.7-1
@@ -513,7 +513,7 @@ nvidia-open-dkms 620.85.02-1
 nvidia-utils 620.85.02-1
 nwg-look 1.2.1-1
 ocl-icd 2.3.5-1
-oh-my-zsh-git r8137.267fbbc3d-1
+oh-my-zsh-git r8139.00c141115-1
 onetbb 2023.2.0-1
 oniguruma 6.9.10-3
 openal 1.25.2-2
@@ -617,7 +617,7 @@ sdl3 3.4.22-1
 seatd 0.9.3-1
 sed 4.10-2
 serd 0.32.10-1
-shaderc 2026.4-1
+shaderc 2026.5-1
 shadow 4.20.5.arch1-1
 shared-mime-info 2.5.1-2
 slang 2.3.3-4
@@ -630,7 +630,7 @@ source-highlight 3.1.9-19
 spandsp 3.1.2-1
 speex 1.2.1-3
 speexdsp 1.2.1-3
-spirv-tools 1:1.4.363.0-1
+spirv-tools 1:1.4.370.0-1
 sqlite 3.55.0-1
 sratom 0.6.22-1
 srt 1.5.7-3
@@ -667,7 +667,7 @@ vid.stab 1.1.2-1
 visual-studio-code-bin 1.150.0-1
 vmaf 3.2.1-1
 volume_key 0.3.12-12
-vulkan-icd-loader 1.4.363.0-1
+vulkan-icd-loader 1.4.370.0-1
 vulkan-mesa-implicit-layers 1:26.3.2-1
 vulkan-radeon 1:26.3.2-1
 wayland 1.26.0-1
@@ -691,7 +691,7 @@ xcb-util-renderutil 0.3.10-2
 xcb-util-wm 0.4.2-2
 xcur2png 0.7.1-9
 xdg-dbus-proxy 0.1.9-1
-xdg-desktop-portal 1.22.1-2
+xdg-desktop-portal 1.22.2-1
 xdg-desktop-portal-gtk 1.15.3-2
 xdg-desktop-portal-hyprland 1.5.0-3
 xdg-utils 1.2.1-2
