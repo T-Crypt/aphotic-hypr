@@ -1,4 +1,4 @@
-# canary 2026-12-20
+# canary 2026-12-21
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -12,8 +12,8 @@ alsa-lib 1.2.16.1-1
 alsa-topology-conf 1.2.5.1-4
 alsa-ucm-conf 1.2.16.1-1
 aom 3.15.3-1
-appstream 1.2.3-1
-aquamarine 0.16.0-1
+appstream 1.2.4-1
+aquamarine 0.16.0-2
 archlinux-keyring 20261204-1
 at-spi2-core 2.62.2-1
 attr 2.6.0-1
@@ -192,7 +192,7 @@ kitty 0.51.1-1
 kitty-shell-integration 0.51.1-1
 kitty-terminfo 0.51.1-1
 kmod 34.4-1
-krb5 1.22.4-1
+krb5 1.22.5-1
 kvantum 1.1.9-1
 kvantum-qt5 1.1.9-1
 kwindowsystem 6.33.0-1
@@ -213,7 +213,7 @@ lib32-icu 78.3-1
 lib32-json-c 0.19-1
 lib32-keyutils 1.6.3-4
 lib32-krb5 1.22.5-1
-lib32-libdisplay-info 0.3.0-1
+lib32-libdisplay-info 0.4.0-3
 lib32-libdrm 2.4.134-1
 lib32-libelf 0.197-1
 lib32-libffi 3.8.3-1
@@ -223,8 +223,8 @@ lib32-libgpg-error 1.62-1
 lib32-libidn2 2.3.8-1
 lib32-libldap 2.7.2-2
 lib32-libnghttp2 1.71.0-1
-lib32-libnghttp3 1.19.0-1
-lib32-libngtcp2 1.26.0-2
+lib32-libnghttp3 1.20.0-1
+lib32-libngtcp2 1.27.0-1
 lib32-libpciaccess 0.19.1-1
 lib32-libpsl 0.21.5-1
 lib32-libssh2 1.11.1-6
@@ -241,16 +241,16 @@ lib32-libxshmfence 1.3.3-1
 lib32-libxxf86vm 1.1.7-1
 lib32-llvm-libs 1:23.1.7-1
 lib32-lm_sensors 1:3.6.2-2
-lib32-mesa 1:26.3.2-1
+lib32-mesa 1:26.3.2-2
 lib32-ncurses 6.6-2
 lib32-nettle 4.0-2
 lib32-openssl 1:4.1.1-1
 lib32-p11-kit 0.26.6-1
 lib32-spirv-tools 1:1.4.370.0-1
-lib32-systemd 262.2-1
+lib32-systemd 262.3-1
 lib32-vulkan-icd-loader 1.4.370.0-1
-lib32-vulkan-mesa-implicit-layers 1:26.3.2-1
-lib32-vulkan-radeon 1:26.3.2-1
+lib32-vulkan-mesa-implicit-layers 1:26.3.2-2
+lib32-vulkan-radeon 1:26.3.2-2
 lib32-wayland 1.26.0-1
 lib32-xcb-util-keysyms 0.4.1-2
 lib32-xz 5.8.5-1
@@ -299,7 +299,7 @@ libdbusmenu-glib 18.10.20180917-2
 libdbusmenu-gtk3 18.10.20180917-2
 libdecor 0.2.5-1
 libdeflate 1.26-1
-libdisplay-info 0.3.0-1
+libdisplay-info 0.4.0-1
 libdovi 3.4.0-1
 libdrm 2.4.134-1
 libdvdnav 7.0.0-1
@@ -361,8 +361,8 @@ libnewt 0.52.25-2
 libnfnetlink 1.0.2-2
 libnftnl 1.3.2-1
 libnghttp2 1.71.0-1
-libnghttp3 1.19.0-1
-libngtcp2 1.26.0-2
+libnghttp3 1.20.0-1
+libngtcp2 1.27.0-1
 libnice 0.1.24-1
 libnl 3.12.0-1
 libnm 1.58.1-3
@@ -469,9 +469,9 @@ libyuv r2921+644251f25-1
 libzip 1.12.1-1
 licenses 20240728-1
 lilv 0.28.0-1
-linux-api-headers 7.3-1
+linux-api-headers 7.4-1
 llhttp 9.3.1-1
-llvm-libs 23.1.7-3
+llvm-libs 23.1.7-4
 lm_sensors 1:3.6.2-1
 lmdb 0.9.35-1
 lsof 4.99.7-1
@@ -488,13 +488,13 @@ matugen 4.2.0-1
 mbedtls3 3.6.8-1
 md4c 0.6.0-2
 mdadm 4.6-2
-mesa 1:26.3.2-1
+mesa 1:26.3.2-2
 ministream 0.99.1-1
 mobile-broadband-provider-info 20261111-1
 mpdecimal 4.0.1-3
 mpfr 4.2.2-1
 mpg123 1.34.1-1
-mpv 1:0.42.0-3
+mpv 1:0.42.0-4
 mtdev 1.1.7-1
 mujs 1.3.11-1
 muparser 2.3.5-2
@@ -513,7 +513,7 @@ nvidia-open-dkms 620.85.02-1
 nvidia-utils 620.85.02-1
 nwg-look 1.2.1-1
 ocl-icd 2.3.5-1
-oh-my-zsh-git r8139.00c141115-1
+oh-my-zsh-git r8144.0893db3e7-1
 onetbb 2023.2.0-1
 oniguruma 6.9.10-3
 openal 1.25.2-2
@@ -550,7 +550,7 @@ peg 0.1.19-1
 perl 5.44.0-1
 perl-error 0.17032-1
 perl-mailtools 2.22-3
-perl-timedate 2.39-1
+perl-timedate 2.40-1
 pinentry 1.3.3-1
 pipewire 1:1.6.12-1
 pipewire-audio 1:1.6.12-1
@@ -641,9 +641,9 @@ svt-av1 4.3.0-1
 swappy 1.8.0-1
 swaylock-effects 1.7.0.0-4
 swaylock-effects-debug 1.7.0.0-4
-systemd 262.2-1
-systemd-libs 262.2-1
-systemd-sysvcompat 262.2-1
+systemd 262.3-1
+systemd-libs 262.3-1
+systemd-sysvcompat 262.3-1
 tar 1.35-5
 tdb 1.4.16-1
 texinfo 7.3-3
@@ -668,8 +668,8 @@ visual-studio-code-bin 1.151.1-1
 vmaf 3.2.1-1
 volume_key 0.3.12-12
 vulkan-icd-loader 1.4.370.0-1
-vulkan-mesa-implicit-layers 1:26.3.2-1
-vulkan-radeon 1:26.3.2-1
+vulkan-mesa-implicit-layers 1:26.3.2-2
+vulkan-radeon 1:26.3.2-2
 wayland 1.26.0-1
 wayland-protocols 1.50-1
 webp-pixbuf-loader 0.2.7-2
@@ -712,8 +712,8 @@ xorgproto 2026.1-1
 xvidcore 1.3.7-4
 xxhash 0.8.4-1
 xz 5.8.5-1
-yay 13.1.0-1
-yay-debug 13.1.0-1
+yay 13.1.1-1
+yay-debug 13.1.1-1
 zeromq 4.3.5-3
 zimg 3.0.6-2
 zix 0.8.2-1
