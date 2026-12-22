@@ -1,4 +1,4 @@
-# canary 2026-12-21
+# canary 2026-12-22
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -88,7 +88,7 @@ file 5.48-1
 file-roller 44.8-1
 filesystem 2025.10.12-1
 findutils 4.11.0-1
-firefox 162.0.1-2
+firefox 162.0.2-1
 flac 1.5.0-1
 flatpak 1:1.18.6-1
 flex 2.7.20-1
@@ -103,13 +103,13 @@ gc 8.2.12-1
 gcc 16.2.1+r23+gd564253eb6c8-1
 gcc-libs 16.2.1+r23+gd564253eb6c8-1
 gcr-4 4.4.1-1
-gdb 18.1-4
-gdb-common 18.1-4
+gdb 18.1-5
+gdb-common 18.1-5
 gdbm 1.26-2
 gdk-pixbuf2 2.44.8-1
 gettext 1.0-2
 giflib 6.1.3-2
-git 2.56.1-1
+git 2.98.0-1
 github-cli 2.108.0-1
 glib-networking 1:2.90.1-1
 glib2 2.90.2-1
@@ -222,7 +222,7 @@ lib32-libglvnd 1.7.1-1
 lib32-libgpg-error 1.62-1
 lib32-libidn2 2.3.8-1
 lib32-libldap 2.7.2-2
-lib32-libnghttp2 1.71.0-1
+lib32-libnghttp2 1.72.0-1
 lib32-libnghttp3 1.20.0-1
 lib32-libngtcp2 1.27.0-1
 lib32-libpciaccess 0.19.1-1
@@ -360,7 +360,7 @@ libnetfilter_conntrack 1.1.1-1
 libnewt 0.52.25-2
 libnfnetlink 1.0.2-2
 libnftnl 1.3.2-1
-libnghttp2 1.71.0-1
+libnghttp2 1.72.0-1
 libnghttp3 1.20.0-1
 libngtcp2 1.27.0-1
 libnice 0.1.24-1
@@ -513,7 +513,7 @@ nvidia-open-dkms 620.85.02-1
 nvidia-utils 620.85.02-1
 nwg-look 1.2.1-1
 ocl-icd 2.3.5-1
-oh-my-zsh-git r8144.0893db3e7-1
+oh-my-zsh-git r8147.85eb471f6-1
 onetbb 2023.2.0-1
 oniguruma 6.9.10-3
 openal 1.25.2-2
@@ -532,7 +532,7 @@ p11-kit 0.26.6-1
 pacman 7.1.0.r9.g54d9411-4
 pacman-contrib 1.13.1-1
 pacman-mirrorlist 20260610-1
-pam 1.7.3-1
+pam 1.7.4-1
 pambase 20260616-1
 pamixer 1.6-4
 pango 1:1.59.0-1
