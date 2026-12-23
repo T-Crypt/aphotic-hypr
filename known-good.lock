@@ -1,4 +1,4 @@
-# canary 2026-12-22
+# canary 2026-12-23
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -22,7 +22,7 @@ autoconf 2.73-1
 automake 1.20-1
 avahi 1:0.9rc5-2
 awww 0.12.1-1
-base 3-3
+base 3-4
 base-devel 1-2
 bash 5.3.20-1
 bibata-cursor-theme 2.0.7-1
@@ -67,7 +67,7 @@ desktop-file-utils 0.29-1
 device-mapper 2.03.44-1
 diffutils 3.12-2
 dkms 3.5.1-1
-double-conversion 3.4.0-1
+double-conversion 3.4.0-2
 duktape 2.7.0-7
 e2fsprogs 1.47.4-1
 egl-gbm 1.1.4-1
@@ -89,7 +89,7 @@ file-roller 44.8-1
 filesystem 2025.10.12-1
 findutils 4.11.0-1
 firefox 162.0.2-1
-flac 1.5.0-1
+flac 1.5.0-2
 flatpak 1:1.18.6-1
 flex 2.7.20-1
 fontconfig 2:2.18.4-1
@@ -99,7 +99,7 @@ fuse-common 3.18.3-1
 fuse3 3.18.3-1
 garcon 4.20.0-2
 gawk 5.4.2-1
-gc 8.2.12-1
+gc 8.2.12-2
 gcc 16.2.1+r23+gd564253eb6c8-1
 gcc-libs 16.2.1+r23+gd564253eb6c8-1
 gcr-4 4.4.1-1
@@ -241,7 +241,7 @@ lib32-libxshmfence 1.3.3-1
 lib32-libxxf86vm 1.1.7-1
 lib32-llvm-libs 1:23.1.7-1
 lib32-lm_sensors 1:3.6.2-2
-lib32-mesa 1:26.3.2-2
+lib32-mesa 1:26.3.3-1
 lib32-ncurses 6.6-2
 lib32-nettle 4.0-2
 lib32-openssl 1:4.1.1-1
@@ -249,8 +249,8 @@ lib32-p11-kit 0.26.6-1
 lib32-spirv-tools 1:1.4.370.0-1
 lib32-systemd 262.3-1
 lib32-vulkan-icd-loader 1.4.370.0-1
-lib32-vulkan-mesa-implicit-layers 1:26.3.2-2
-lib32-vulkan-radeon 1:26.3.2-2
+lib32-vulkan-mesa-implicit-layers 1:26.3.3-1
+lib32-vulkan-radeon 1:26.3.3-1
 lib32-wayland 1.26.0-1
 lib32-xcb-util-keysyms 0.4.1-2
 lib32-xz 5.8.5-1
@@ -268,7 +268,7 @@ libatasmart 0.19-8
 libatomic 16.2.1+r23+gd564253eb6c8-1
 libavc1394 0.5.4-7
 libavif 1.4.2-1
-libb2 0.98.1-3
+libb2 0.98.1-4
 libblake3 1.8.7-1
 libblockdev 3.6.0-1
 libblockdev-crypto 3.6.0-1
@@ -364,7 +364,7 @@ libnghttp2 1.72.0-1
 libnghttp3 1.20.0-1
 libngtcp2 1.27.0-1
 libnice 0.1.24-1
-libnl 3.12.0-1
+libnl 3.12.0-2
 libnm 1.58.1-3
 libnma 1.10.6-3
 libnma-common 1.10.6-3
@@ -382,7 +382,7 @@ libpipewire 1:1.6.12-1
 libplacebo 7.387.0-2
 libpng 1.6.59-1
 libprocps 3.3.17-5
-libproxy 0.5.12-1
+libproxy 0.5.12-2
 libpsl 0.21.5-2
 libpulse 17.0+r134+g77d25a1e6-2
 libquadmath 16.2.1+r23+gd564253eb6c8-1
@@ -488,7 +488,7 @@ matugen 4.2.0-1
 mbedtls3 3.6.8-1
 md4c 0.6.0-2
 mdadm 4.6-2
-mesa 1:26.3.2-2
+mesa 1:26.3.3-1
 ministream 0.99.1-1
 mobile-broadband-provider-info 20261111-1
 mpdecimal 4.0.1-3
@@ -650,7 +650,7 @@ texinfo 7.3-3
 thunar 4.20.11-1
 thunar-archive-plugin 0.6.0-1
 tinysparql 3.12.0-1
-tomlplusplus 3.5.1-1
+tomlplusplus 3.5.2-1
 tpm2-tss 4.2.2s-2
 tslib 1.24-1
 ttf-jetbrains-mono-nerd 3.5.1-2
@@ -668,8 +668,8 @@ visual-studio-code-bin 1.151.1-1
 vmaf 3.2.1-1
 volume_key 0.3.12-12
 vulkan-icd-loader 1.4.370.0-1
-vulkan-mesa-implicit-layers 1:26.3.2-2
-vulkan-radeon 1:26.3.2-2
+vulkan-mesa-implicit-layers 1:26.3.3-1
+vulkan-radeon 1:26.3.3-1
 wayland 1.26.0-1
 wayland-protocols 1.50-1
 webp-pixbuf-loader 0.2.7-2
