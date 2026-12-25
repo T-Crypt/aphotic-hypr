@@ -1,4 +1,4 @@
-# canary 2026-12-24
+# canary 2026-12-25
 abseil-cpp 20260817.0-2
 accountsservice 26.27.3-1
 acl 2.4.0-1
@@ -664,7 +664,7 @@ util-linux-libs 2.42.4-1
 v4l-utils 1.32.0-2
 vapoursynth 81-1
 vid.stab 1.1.2-1
-visual-studio-code-bin 1.151.1-1
+visual-studio-code-bin 1.151.1-2
 vmaf 3.2.1-1
 volume_key 0.3.12-12
 vulkan-icd-loader 1.4.370.0-1
@@ -678,7 +678,7 @@ wf-recorder 0.6.0-3
 which 2.26-1
 wireplumber 0.5.21-1
 wl-clipboard 1:2.3.0-1
-wpa_supplicant 2:2.12-2
+wpa_supplicant 2:2.12.2-1
 x264 3:0.165.r3222.b35605a-2
 x265 4.4-1
 xcb-proto 1.17.0-4
